@@ -1,6 +1,12 @@
 /* ==========================================================================
-   Lumière House (by Creative Kairos) — Photo & Video Booking Page
+   Lumière House (by Creative Kairos) — Photo & Video Booking Request
    ========================================================================== */
+
+const BOOKING_CONFIG = {
+  brandName: "Lumière House",
+  parentCompany: "Creative Kairos",
+  contactEmail: "studio@creativekairos.com" // Replace with live studio email
+};
 
 let lastSummaryText = "";
 
@@ -9,16 +15,16 @@ function getSelectedService() {
   return checked ? checked.value : "Photo + Video";
 }
 
-function formatReadableDate(isoValue) {
-  if (!isoValue) return "Flexible / not chosen yet";
+function formatDate(isoValue) {
+  if (!isoValue) return "Not selected";
   const parts = isoValue.split("-");
   if (parts.length !== 3) return isoValue;
-  const dt = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
-  if (Number.isNaN(dt.getTime())) return isoValue;
-  return dt.toLocaleDateString(undefined, {
+  const date = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+  if (Number.isNaN(date.getTime())) return isoValue;
+  return date.toLocaleDateString(undefined, {
     year: "numeric",
     month: "short",
-    day: "numeric",
+    day: "numeric"
   });
 }
 
@@ -37,29 +43,22 @@ function updateSummary() {
   if (sumService) sumService.textContent = getSelectedService();
   if (sumType && shootType) sumType.textContent = shootType.value;
   if (sumLength && sessionLength) sumLength.textContent = sessionLength.value;
-  if (sumDate && bookingDate) {
-    sumDate.textContent = formatReadableDate(bookingDate.value);
-  }
+  if (sumDate && bookingDate) sumDate.textContent = formatDate(bookingDate.value);
   if (sumLocation && shootLocation) {
-    const loc = shootLocation.value.trim();
-    sumLocation.textContent = loc || "To be decided";
+    sumLocation.textContent = shootLocation.value.trim() || "Not specified";
   }
 }
 
 function initDateMinimum() {
-  const today = new Date();
-  const yyyy = today.getFullYear();
-  const mm = String(today.getMonth() + 1).padStart(2, "0");
-  const dd = String(today.getDate()).padStart(2, "0");
-  const minStr = `${yyyy}-${mm}-${dd}`;
-
+  const now = new Date();
+  const minStr = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
   const bookingDate = document.getElementById("bookingDate");
   const backupDate = document.getElementById("backupDate");
   if (bookingDate) bookingDate.min = minStr;
   if (backupDate) backupDate.min = minStr;
 }
 
-function buildBookingSummaryText() {
+function buildSummary() {
   const service = getSelectedService();
   const shootType = document.getElementById("shootType").value;
   const sessionLength = document.getElementById("sessionLength").value;
@@ -73,22 +72,21 @@ function buildBookingSummaryText() {
   const brief = document.getElementById("projectBrief").value.trim();
 
   const lines = [
-    `Booking Request — Lumière House (by Creative Kairos)`,
-    `Service: ${service}`,
+    `Booking Request — ${BOOKING_CONFIG.brandName} (${BOOKING_CONFIG.parentCompany})`,
+    `Coverage: ${service}`,
     `Shoot type: ${shootType}`,
     `Length: ${sessionLength}`,
-    `Preferred date: ${formatReadableDate(date)}`,
+    `Preferred date: ${formatDate(date)}`
   ];
-  if (backupDate) lines.push(`Backup date: ${formatReadableDate(backupDate)}`);
+  if (backupDate) lines.push(`Backup date: ${formatDate(backupDate)}`);
   lines.push(`Location: ${location}`);
   lines.push(`Budget range: ${budget}`);
   lines.push(`Name / studio: ${name}`);
   lines.push(`Email: ${email}`);
-  if (phone) lines.push(`Phone / WhatsApp: ${phone}`);
+  if (phone) lines.push(`Phone: ${phone}`);
   lines.push("");
-  lines.push("Project details:");
+  lines.push("Deliverables & notes:");
   lines.push(brief);
-
   return lines.join("\n");
 }
 
@@ -102,14 +100,8 @@ function initMobileNav() {
     toggle.setAttribute("aria-expanded", String(open));
   };
 
-  toggle.addEventListener("click", () => {
-    setOpen(!nav.classList.contains("is-open"));
-  });
-
-  nav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => setOpen(false));
-  });
-
+  toggle.addEventListener("click", () => setOpen(!nav.classList.contains("is-open")));
+  nav.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => setOpen(false)));
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && nav.classList.contains("is-open")) {
       setOpen(false);
@@ -180,13 +172,12 @@ function initBookingForm() {
     const emailErr = document.getElementById("emailError");
     const briefErr = document.getElementById("briefError");
 
-    const clearField = (input, errEl) => {
-      errEl.textContent = "";
+    const clearField = (input, err) => {
+      err.textContent = "";
       input.removeAttribute("aria-invalid");
     };
-
-    const failField = (input, errEl, message) => {
-      errEl.textContent = message;
+    const failField = (input, err, msg) => {
+      err.textContent = msg;
       input.setAttribute("aria-invalid", "true");
       if (!firstInvalid) firstInvalid = input;
     };
@@ -198,29 +189,18 @@ function initBookingForm() {
     clearField(brief, briefErr);
 
     if (!date.value) {
-      failField(date, dateErr, "Please choose a preferred date.");
+      failField(date, dateErr, "Please select a preferred date.");
     } else if (date.min && date.value < date.min) {
-      failField(date, dateErr, "Please pick today or a future date.");
+      failField(date, dateErr, "Please choose today or a future date.");
     }
 
-    if (!location.value.trim()) {
-      failField(location, locationErr, "Please add a city, venue, or studio.");
-    }
-
-    if (!name.value.trim()) {
-      failField(name, nameErr, "Please add your name or studio.");
-    }
-
+    if (!location.value.trim()) failField(location, locationErr, "Please specify a location.");
+    if (!name.value.trim()) failField(name, nameErr, "Please enter your name or studio.");
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
       failField(email, emailErr, "Please enter a valid email address.");
     }
-
     if (brief.value.trim().length < 15) {
-      failField(
-        brief,
-        briefErr,
-        "Add a short line about what you need (at least 15 characters)."
-      );
+      failField(brief, briefErr, "Please outline deliverables or scope (at least 15 characters).");
     }
 
     if (firstInvalid) {
@@ -229,22 +209,21 @@ function initBookingForm() {
       return;
     }
 
-    lastSummaryText = buildBookingSummaryText();
+    lastSummaryText = buildSummary();
     const service = getSelectedService();
-    const subject = encodeURIComponent(
-      `${service} booking — ${name.value.trim()} (${date.value})`
-    );
+    const subject = encodeURIComponent(`${service} booking — ${name.value.trim()} (${date.value})`);
     const body = encodeURIComponent(lastSummaryText);
-    mailtoLink.href = `mailto:studio@creativekairos.com?subject=${subject}&body=${body}`;
+    mailtoLink.href = `mailto:${BOOKING_CONFIG.contactEmail}?subject=${subject}&body=${body}`;
 
-    statusText.textContent = `Booking request ready for ${name.value.trim()} (${service} on ${formatReadableDate(date.value)}). Because this is a static site, nothing is sent automatically yet — open the pre-filled email draft below or copy your summary.`;
+    statusText.textContent = `Booking request ready for ${name.value.trim()} (${service}, ${formatDate(date.value)}). Static hosting cannot send email automatically, so open the email draft below or copy your summary.`;
     statusBox.classList.add("is-visible");
+
     const reducedMotion =
       window.matchMedia &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     statusBox.scrollIntoView({
       behavior: reducedMotion ? "auto" : "smooth",
-      block: "nearest",
+      block: "nearest"
     });
   });
 }
