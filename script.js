@@ -1,105 +1,105 @@
 /* ==========================================================================
-   Creative Kairos — Interactive Lookbook, Archive Index & Exhibition Lightbox
+   Creative Kairos — Lookbook, Project Index & Lightbox
    ========================================================================== */
 
 const STUDIO_PLATES = [
   {
-    id: "CK-01",
-    title: "Casa Solis travertine pavilion",
-    client: "Atelier Vermeer Architects",
+    id: "01",
+    title: "Courtyard House",
+    client: "Mendes & Partners",
     discipline: "Architecture",
     year: "2026",
     location: "Lisbon",
-    format: "Phase One IQ4 150MP · 45mm tilt-shift",
-    lighting: "Unmodified morning eastern sun, 07:40 local",
+    format: "Medium format digital, 45mm",
+    lighting: "Early morning daylight",
     layout: "wide-left",
     ratio: "ratio-landscape",
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
-    caption: "Monolithic limestone elevations photographed over three consecutive mornings to register shadow geometry across the courtyard facade."
+    caption: "We spent three quiet mornings outside the house waiting for the low sun to trace the courtyard walls and stonework."
   },
   {
-    id: "CK-02",
-    title: "Autumn tailoring study No. 04",
-    client: "Maison Kestrel",
+    id: "02",
+    title: "Summer Lookbook",
+    client: "Nora & Co.",
     discipline: "Editorial",
     year: "2026",
     location: "Milan",
-    format: "Hasselblad 907X · 55mm f/2.5",
-    lighting: "North-facing studio clerestory with negative fill",
+    format: "Medium format digital, 55mm",
+    lighting: "Open shade & afternoon sun",
     layout: "tall-right",
     ratio: "ratio-portrait",
     image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1100&q=85",
-    caption: "Lookbook series examining unlined wool silhouettes and raw linen drape for the Autumn/Winter collection monograph."
+    caption: "A relaxed, color-forward lookbook photographed outdoors in warm afternoon light."
   },
   {
-    id: "CK-03",
-    title: "Stoneware vessels & cast plaster",
-    client: "Kuroda Editions",
+    id: "03",
+    title: "Tableware Series",
+    client: "Taro Ceramics",
     discipline: "Still life",
     year: "2026",
     location: "Studio A",
-    format: "Medium format digital · 120mm macro",
-    lighting: "Single diffused overhead scrim, 5200K continuous",
+    format: "Medium format digital, 120mm",
+    lighting: "Soft overhead window light",
     layout: "tall-left",
     ratio: "ratio-portrait",
     image: "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1100&q=85",
-    caption: "Catalog documentation of hand-thrown stoneware glazes, prioritizing surface grain and quiet tonal separation."
+    caption: "Catalog photos of hand-thrown stoneware, letting the raw clay texture and glazes speak for themselves."
   },
   {
-    id: "CK-04",
-    title: "Timber gallery & concrete stair",
-    client: "Nordic Craft Foundation",
+    id: "04",
+    title: "Oak & Concrete Home",
+    client: "Nordic Build Journal",
     discipline: "Architecture",
     year: "2025",
     location: "Copenhagen",
-    format: "4x5 large format · Kodak Portra 160",
-    lighting: "Ambient overcast daylight through diffused roof lights",
+    format: "4×5 film, Portra 160",
+    lighting: "Overcast daylight through skylights",
     layout: "wide-right",
     ratio: "ratio-landscape",
     image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-    caption: "Permanent exhibition archive documenting the acoustic oak ceiling and cantilevered stair prior to public opening."
+    caption: "Photographed on an overcast afternoon before move-in day to keep the wood tones calm and even."
   },
   {
-    id: "CK-05",
-    title: "Portrait of sculptor H. Lindholm",
-    client: "Monograph Quarterly",
+    id: "05",
+    title: "Helena in the Studio",
+    client: "Weekend Edition",
     discipline: "Portrait",
     year: "2025",
     location: "Stockholm",
-    format: "Medium format film · 80mm f/2.8",
-    lighting: "Available workshop window light, reflector fill",
+    format: "Medium format film, 80mm",
+    lighting: "Single north window",
     layout: "half-left",
     ratio: "ratio-portrait",
     image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1100&q=85",
-    caption: "Environmental sitting photographed in the artist's plaster studio for the annual European Makers print issue."
+    caption: "A quick afternoon sitting next to a tall workshop window between finishing pieces."
   },
   {
-    id: "CK-06",
-    title: "Botanical glass & linen study",
-    client: "Sable Apothecary",
+    id: "06",
+    title: "Linen & Glass",
+    client: "Bramble Home",
     discipline: "Still life",
     year: "2025",
     location: "Studio B",
-    format: "Phase One IQ4 150MP · 90mm",
-    lighting: "Hard directional fresnel through architectural louvers",
+    format: "Medium format digital, 90mm",
+    lighting: "Directional side light",
     layout: "half-right",
     ratio: "ratio-landscape",
     image: "https://images.unsplash.com/photo-1544457070-4cd773b4d71e?auto=format&fit=crop&w=1300&q=85",
-    caption: "Packaging and print campaign studies focused on refraction, amber glass density, and unbleached textile backdrops."
+    caption: "Simple studies of glass, linen folds, and warm morning shadows for a small home goods launch."
   },
   {
-    id: "CK-07",
-    title: "Coastal concrete residence",
-    client: "Studio Varga",
+    id: "07",
+    title: "House Above the Bay",
+    client: "Diaz Architecture",
     discipline: "Editorial",
     year: "2025",
     location: "Mallorca",
-    format: "Medium format digital · 38mm",
-    lighting: "Late afternoon coastal haze, 17:15 local",
+    format: "Medium format digital, 38mm",
+    lighting: "Late afternoon coastal light",
     layout: "center-feature",
     ratio: "ratio-wide",
     image: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1600&q=85",
-    caption: "Multi-day architectural and lifestyle commission balancing interior spatial clarity with quiet human scale."
+    caption: "Two days following the sea breeze through open terraces and quiet concrete rooms."
   }
 ];
 
@@ -145,10 +145,21 @@ function attachFallback(img, plateId, title) {
   );
 }
 
-function initHeroFallback() {
+function initHero() {
   const heroImg = document.getElementById("heroPlateImg");
-  if (!heroImg) return;
-  attachFallback(heroImg, "CK-01", "Casa Solis travertine pavilion");
+  if (heroImg) {
+    attachFallback(heroImg, "01", "Courtyard House");
+  }
+  const heroTrigger = document.getElementById("heroPlateTrigger");
+  if (heroTrigger) {
+    heroTrigger.addEventListener("click", () => {
+      activeFilter = "All";
+      syncFilterButtons();
+      renderLookbook();
+      renderArchiveTable();
+      openLightboxById("01", heroTrigger);
+    });
+  }
 }
 
 function renderLookbook() {
@@ -172,7 +183,7 @@ function renderLookbook() {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "work-trigger";
-    btn.setAttribute("aria-label", `Inspect ${plate.title}, plate ${plate.id}`);
+    btn.setAttribute("aria-label", `View ${plate.title}, project ${plate.id}`);
     btn.addEventListener("click", () => openLightboxById(plate.id, btn));
 
     const frame = document.createElement("div");
@@ -194,10 +205,8 @@ function renderLookbook() {
 
     const subMeta = document.createElement("div");
     subMeta.className = "work-submeta";
-    subMeta.appendChild(createTextElement("span", "", plate.client));
-    subMeta.appendChild(
-      createTextElement("span", "", `${plate.discipline} · ${plate.year}`)
-    );
+    subMeta.appendChild(createTextElement("span", "", `${plate.client}, ${plate.location}`));
+    subMeta.appendChild(createTextElement("span", "", plate.year));
 
     btn.appendChild(metaBar);
     btn.appendChild(subMeta);
@@ -214,7 +223,7 @@ function renderArchiveTable() {
 
   tbody.replaceChildren();
   if (countEl) {
-    countEl.textContent = `${plates.length} ${plates.length === 1 ? "commission" : "commissions"} listed`;
+    countEl.textContent = `${plates.length} ${plates.length === 1 ? "project" : "projects"}`;
   }
 
   plates.forEach((plate) => {
@@ -222,7 +231,7 @@ function renderArchiveTable() {
     tr.className = "archive-row";
     tr.tabIndex = 0;
     tr.setAttribute("role", "button");
-    tr.setAttribute("aria-label", `Open technical sheet for ${plate.title}`);
+    tr.setAttribute("aria-label", `Open details for ${plate.title}`);
 
     tr.appendChild(createTextElement("td", "", plate.id));
     tr.appendChild(createTextElement("td", "col-project", plate.title));
@@ -233,9 +242,7 @@ function renderArchiveTable() {
 
     const actionCell = document.createElement("td");
     actionCell.className = "col-action";
-    actionCell.appendChild(
-      createTextElement("span", "archive-view-cue", "Inspect plate")
-    );
+    actionCell.appendChild(createTextElement("span", "archive-view-cue", "View"));
     tr.appendChild(actionCell);
 
     tr.addEventListener("click", () => openLightboxById(plate.id, tr));
@@ -250,23 +257,26 @@ function renderArchiveTable() {
   });
 }
 
+function syncFilterButtons() {
+  document.querySelectorAll(".filter-btn").forEach((b) => {
+    const active = (b.dataset.filter || "All") === activeFilter;
+    b.classList.toggle("is-active", active);
+    b.setAttribute("aria-pressed", String(active));
+  });
+}
+
 function initFilters() {
-  const buttons = document.querySelectorAll(".filter-btn");
-  buttons.forEach((btn) => {
+  document.querySelectorAll(".filter-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       activeFilter = btn.dataset.filter || "All";
-      buttons.forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle("is-active", active);
-        b.setAttribute("aria-pressed", String(active));
-      });
+      syncFilterButtons();
       renderLookbook();
       renderArchiveTable();
     });
   });
 }
 
-/* Exhibition Lightbox */
+/* Lightbox */
 const lightboxEl = document.getElementById("lightbox");
 const lbImg = document.getElementById("lbImage");
 const lbCounter = document.getElementById("lbCounter");
@@ -292,7 +302,7 @@ function populateLightbox(index) {
   lbImg.src = plate.image;
   lbImg.alt = `${plate.title} — ${plate.client}`;
 
-  lbCounter.textContent = `Plate ${String(currentLightboxIndex + 1).padStart(2, "0")} of ${String(plates.length).padStart(2, "0")}`;
+  lbCounter.textContent = `${String(currentLightboxIndex + 1).padStart(2, "0")} / ${String(plates.length).padStart(2, "0")}`;
   lbPlateId.textContent = `${plate.id} · ${plate.year}`;
   lbTitle.textContent = plate.title;
   lbCaption.textContent = plate.caption;
@@ -383,7 +393,7 @@ function initLightbox() {
   });
 }
 
-/* Mobile Navigation */
+/* Mobile Nav */
 function initMobileNav() {
   const toggle = document.getElementById("navToggle");
   const nav = document.getElementById("siteNav");
@@ -410,7 +420,7 @@ function initMobileNav() {
   });
 }
 
-/* Active Section Navigation Highlight */
+/* Active Section Nav Highlight */
 function initActiveNav() {
   const navLinks = Array.from(document.querySelectorAll(".site-nav a[href^='#']"));
   if (!navLinks.length || typeof IntersectionObserver === "undefined") return;
@@ -429,8 +439,7 @@ function initActiveNav() {
       if (!visible.length) return;
       const activeId = visible[0].target.id;
       navLinks.forEach((link) => {
-        const isCurrent = link.getAttribute("href") === `#${activeId}`;
-        if (isCurrent) {
+        if (link.getAttribute("href") === `#${activeId}`) {
           link.setAttribute("aria-current", "true");
         } else {
           link.removeAttribute("aria-current");
@@ -443,7 +452,38 @@ function initActiveNav() {
   sections.forEach((section) => observer.observe(section));
 }
 
-/* Commission Inquiry Validation */
+/* Gentle Scroll Reveal */
+function initReveal() {
+  if (
+    typeof IntersectionObserver === "undefined" ||
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  ) {
+    return;
+  }
+
+  const targets = document.querySelectorAll(
+    ".section-header-row, .archive-intro, .about-grid, .inquiry-info, .inquiry-form-col"
+  );
+  if (!targets.length) return;
+
+  targets.forEach((el) => el.classList.add("reveal"));
+
+  const observer = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.04, rootMargin: "0px 0px -24px 0px" }
+  );
+
+  targets.forEach((el) => observer.observe(el));
+}
+
+/* Contact Form Validation */
 function initInquiryForm() {
   const form = document.getElementById("inquiryForm");
   const status = document.getElementById("formStatus");
@@ -477,7 +517,7 @@ function initInquiryForm() {
     clearField(brief, briefErr);
 
     if (!name.value.trim()) {
-      failField(name, nameErr, "Please provide your name or studio.");
+      failField(name, nameErr, "Please add your name or studio.");
     }
 
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
@@ -488,7 +528,7 @@ function initInquiryForm() {
       failField(
         brief,
         briefErr,
-        "Please include a brief summary of scope, dates, or deliverables (at least 20 characters)."
+        "Share a sentence or two about the shoot (at least 20 characters)."
       );
     }
 
@@ -499,19 +539,20 @@ function initInquiryForm() {
     }
 
     const discipline = document.getElementById("projectDiscipline").value;
-    status.textContent = `Preview confirmation: commission dossier prepared for ${name.value.trim()} (${discipline}). No email is sent from this static site — contact studio@creativekairos.com directly.`;
+    status.textContent = `Thanks, ${name.value.trim()}. Your note about ${discipline.toLowerCase()} was validated here — since this is a static site, no email was sent yet. Write to studio@creativekairos.com directly to reach us.`;
     status.classList.add("is-visible");
     form.reset();
   });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  initHeroFallback();
+  initHero();
   renderLookbook();
   renderArchiveTable();
   initFilters();
   initLightbox();
   initMobileNav();
   initActiveNav();
+  initReveal();
   initInquiryForm();
 });
