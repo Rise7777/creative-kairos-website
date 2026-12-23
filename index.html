@@ -3,26 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lumière House — Photography Studio by Creative Kairos</title>
-  <meta name="description" content="Lumière House is an independent photography studio by Creative Kairos, shooting architecture, lookbooks, still life, and portraits in natural light.">
+  <title>Lumière House — Photography &amp; Video Studio by Creative Kairos</title>
+  <meta name="description" content="Lumière House is an independent photography and video studio by Creative Kairos, focused on architecture, editorial campaigns, still life, and portraiture.">
+  <meta property="og:title" content="Lumière House — Creative Kairos">
+  <meta property="og:description" content="Independent photography and video studio for architecture, editorial work, still life, and portraits.">
+  <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="assets/creative-kairos-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Header -->
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Header Navigation -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand-lockup" aria-label="Lumière House, a Creative Kairos studio — home">
-        <span class="logo-frame logo-frame--nav">
-          <img src="assets/creative-kairos-logo.png" alt="Creative Kairos official logo" width="42" height="42">
+        <span class="logo-mat logo-mat--nav">
+          <img src="assets/creative-kairos-logo.png" alt="Creative Kairos official logo" width="38" height="38">
         </span>
-        <span class="brand-meta">
+        <span class="brand-text">
           <span class="brand-name">Lumière House</span>
-          <span class="brand-sub">by Creative Kairos</span>
+          <span class="brand-parent">Creative Kairos</span>
         </span>
       </a>
 
@@ -32,108 +37,98 @@
         <a href="#work">Work</a>
         <a href="#index">Index</a>
         <a href="#about">About</a>
-        <a href="booking.html">Book</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
         <a href="#contact">Contact</a>
+        <a href="booking.html" class="nav-cta">Book a shoot</a>
       </nav>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Hero (Warm Ivory) -->
-    <section class="hero band-ivory" aria-labelledby="hero-title">
+  <main id="main-content">
+    <!-- Hero: Photography-Led Asymmetric Spread -->
+    <section id="top" class="hero surface-ivory" aria-labelledby="hero-title">
       <div class="container">
         <div class="grid-12 hero-grid">
-          <div class="hero-copy-col">
-            <div class="hero-lead">
-              <p class="hero-kicker">Independent studio · Booking early 2027</p>
-              <h1 id="hero-title" class="editorial-title hero-headline">
-                Quiet, daylight photography for <em>spaces, objects, and people.</em>
-              </h1>
-              <p class="body-copy hero-statement">
-                We photograph architecture, lookbooks, still life, and portraits on medium format and 4×5 film. We keep our calendar small so every project gets unhurried scouting, real light, and careful prints.
-              </p>
-              <div class="hero-actions">
-                <a href="booking.html" class="btn-primary">Book photo or video</a>
-                <a href="#work" class="btn-link">See the work</a>
+          <div class="hero-copy">
+            <p class="meta-text">Lumière House · by Creative Kairos</p>
+            <h1 id="hero-title" class="display-title hero-title">
+              Photography and film shaped by natural light and clear framing.
+            </h1>
+            <p class="body-text hero-description">
+              An independent studio producing architectural documentation, editorial campaigns, still life, and portraits for brands, designers, and publications.
+            </p>
+            <div class="hero-actions">
+              <a href="booking.html" class="btn-primary">Book a shoot</a>
+              <a href="#work" class="text-link">View selected work</a>
+            </div>
+          </div>
+
+          <figure class="hero-media">
+            <button type="button" id="heroPlateTrigger" class="image-trigger" aria-label="Inspect Study 01 placeholder photograph">
+              <div class="media-frame ratio-hero">
+                <!-- Replace hero src in index.html and STUDIO_CONFIG.projects[0] in script.js with original studio photography -->
+                <img
+                  id="heroPlateImg"
+                  src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85"
+                  alt="Architectural exterior in morning light — temporary placeholder image"
+                  width="1600"
+                  height="1120"
+                  fetchpriority="high"
+                  decoding="async"
+                >
               </div>
-            </div>
-
-            <div class="hero-notes" aria-label="Studio notes">
-              <span>Medium format &amp; 4×5 film</span>
-              <span class="note-dot" aria-hidden="true">·</span>
-              <span>Available worldwide</span>
-              <span class="note-dot" aria-hidden="true">·</span>
-              <span>Archival prints</span>
-            </div>
-          </div>
-
-          <div class="hero-media-col">
-            <figure class="hero-figure">
-              <button type="button" class="hero-image-trigger" id="heroPlateTrigger" aria-label="View Courtyard House, Lisbon in detail">
-                <div class="plate-frame hero-plate">
-                  <img
-                    id="heroPlateImg"
-                    src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85"
-                    alt="Sunlit courtyard home photographed in early morning light by Lumière House"
-                    width="1600"
-                    height="1200"
-                  >
-                </div>
-              </button>
-              <figcaption class="editorial-caption">
-                <span class="caption-title">Courtyard House, Lisbon</span>
-                <span>Mendes &amp; Partners · 2026</span>
-              </figcaption>
-            </figure>
-          </div>
+            </button>
+            <figcaption class="caption-line">
+              <span class="caption-primary">Study 01 — Exterior &amp; daylight</span>
+              <span class="caption-note">Reference placeholder</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- Selected Work (Champagne Beige) -->
-    <section id="work" class="section band-champagne" aria-labelledby="work-heading">
+    <!-- Selected Work: Curated Asymmetric Exhibition -->
+    <section id="work" class="section surface-soft" aria-labelledby="work-heading">
       <div class="container">
-        <div class="section-header-row">
-          <div class="section-header-main">
-            <h2 id="work-heading" class="section-heading">Selected work</h2>
-            <p class="section-intro">A mix of client shoots and personal studies from the past two years.</p>
+        <div class="section-head">
+          <div class="section-head-main">
+            <h2 id="work-heading" class="section-title">Selected work</h2>
+            <p class="section-note">
+              Temporary stock reference images showing layout and pacing. Replace each entry in <code>script.js</code> with final Lumière House photography.
+            </p>
           </div>
-          <div class="section-header-aside">
-            <div class="filter-bar" role="group" aria-label="Filter projects by category">
-              <button type="button" class="filter-btn is-active" data-filter="All" aria-pressed="true">All</button>
-              <button type="button" class="filter-btn" data-filter="Editorial" aria-pressed="false">Editorial</button>
-              <button type="button" class="filter-btn" data-filter="Architecture" aria-pressed="false">Architecture</button>
-              <button type="button" class="filter-btn" data-filter="Still life" aria-pressed="false">Still life</button>
-              <button type="button" class="filter-btn" data-filter="Portrait" aria-pressed="false">Portrait</button>
-            </div>
+          <div class="filter-bar" role="group" aria-label="Filter work by category">
+            <button type="button" class="filter-btn is-active" data-filter="All" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="Architecture" aria-pressed="false">Architecture</button>
+            <button type="button" class="filter-btn" data-filter="Editorial" aria-pressed="false">Editorial</button>
+            <button type="button" class="filter-btn" data-filter="Still life" aria-pressed="false">Still life</button>
+            <button type="button" class="filter-btn" data-filter="Portrait" aria-pressed="false">Portrait</button>
           </div>
         </div>
 
-        <div id="lookbookGrid" class="lookbook-grid" aria-live="polite"></div>
+        <div id="lookbookGrid" class="exhibition-grid" aria-live="polite"></div>
       </div>
     </section>
 
-    <!-- Project Index (Warm Ivory) -->
-    <section id="index" class="section band-ivory" aria-labelledby="index-heading">
+    <!-- Project Index -->
+    <section id="index" class="section surface-ivory" aria-labelledby="index-heading">
       <div class="container">
-        <div class="archive-intro">
-          <div>
-            <h2 id="index-heading" class="section-heading">Project index</h2>
-          </div>
-          <span id="archiveCount" class="archive-count">7 projects</span>
+        <div class="index-head">
+          <h2 id="index-heading" class="section-title">Project index</h2>
+          <span id="archiveCount" class="meta-text">5 entries</span>
         </div>
 
-        <div class="archive-table-wrap">
-          <table class="archive-table">
+        <div class="table-wrap">
+          <table class="index-table">
             <thead>
               <tr>
                 <th scope="col">No.</th>
-                <th scope="col">Project</th>
-                <th scope="col">Client</th>
-                <th scope="col">Type</th>
-                <th scope="col">Location</th>
-                <th scope="col">Year</th>
-                <th scope="col"><span class="sr-only">Action</span></th>
+                <th scope="col">Study</th>
+                <th scope="col">Category</th>
+                <th scope="col">Format</th>
+                <th scope="col">Status</th>
+                <th scope="col"><span class="sr-only">Open</span></th>
               </tr>
             </thead>
             <tbody id="archiveBody"></tbody>
@@ -142,134 +137,176 @@
       </div>
     </section>
 
-    <!-- About the Studio (Champagne Beige) -->
-    <section id="about" class="section band-champagne" aria-labelledby="about-heading">
+    <!-- About & Parent Company -->
+    <section id="about" class="section surface-soft" aria-labelledby="about-heading">
       <div class="container">
-        <div class="grid-12 about-grid">
-          <div class="practice-lead">
-            <h2 id="about-heading" class="section-heading">About the studio</h2>
-
-            <blockquote class="studio-quote">
-              “Most of what makes a photograph stay with you happens before the shutter clicks — waiting for the room to settle and the light to cross the wall.”
-            </blockquote>
-
-            <div class="brand-colophon">
-              <span class="logo-frame logo-frame--colophon">
-                <img src="assets/creative-kairos-logo.png" alt="Creative Kairos brand mark" width="52" height="52">
+        <div class="grid-12">
+          <div class="col-left">
+            <h2 id="about-heading" class="section-title">About</h2>
+            <div class="parent-mark">
+              <span class="logo-mat logo-mat--about">
+                <img src="assets/creative-kairos-logo.png" alt="Creative Kairos official logo" width="48" height="48">
               </span>
-              <div class="colophon-text">
-                <h3>Creative Kairos</h3>
-                <p>The company behind Lumière House — photography, art direction, and small-edition prints.</p>
+              <div>
+                <p class="parent-title">Creative Kairos</p>
+                <p class="parent-desc">Parent company of Lumière House</p>
               </div>
             </div>
           </div>
 
-          <div class="practice-body">
-            <p class="body-copy">
-              We’re a small studio that prefers honest framing over heavy retouching. Most shoots start the day before with a notebook, a compass app, and a slow walk around the space to see where the light actually falls.
+          <div class="col-right prose-stack">
+            <p class="lead-text">
+              Lumière House is the dedicated photography and video studio operating under Creative Kairos.
             </p>
-            <p class="body-copy">
-              Whether we’re documenting a newly finished home, a seasonal lookbook, or a shelf of handmade ceramics, the goal stays the same: clear, unforced pictures that still feel right years from now — in print or on screen.
+            <p class="body-text">
+              We work across architectural documentation, editorial campaigns, still life, and portraiture — shooting both stills and motion with a straightforward, restrained visual approach. Rather than relying on heavy post-processing, we focus on framing, timing, and natural light on set.
             </p>
-
-            <div class="practice-columns">
-              <div>
-                <h3 class="practice-list-title">What we shoot</h3>
-                <ul class="clean-list">
-                  <li>Architecture &amp; lived-in interiors</li>
-                  <li>Lookbooks &amp; brand campaigns</li>
-                  <li>Ceramics, packaging &amp; still life</li>
-                  <li>Portraits in studios and homes</li>
-                </ul>
-              </div>
-              <div>
-                <h3 class="practice-list-title">How we work</h3>
-                <ul class="clean-list">
-                  <li>Daylight scouting before every shoot</li>
-                  <li>Medium format digital &amp; 4×5 film</li>
-                  <li>Gentle, true-to-life color grading</li>
-                  <li>Print proofs &amp; long-term archiving</li>
-                </ul>
-              </div>
-            </div>
+            <p class="body-text">
+              Creative Kairos oversees production coordination, client licensing, and studio direction across projects, keeping communication direct from initial brief through final file delivery.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact (Warm Ivory) -->
-    <section id="contact" class="section band-ivory" aria-labelledby="contact-heading">
+    <!-- Services -->
+    <section id="services" class="section surface-ivory" aria-labelledby="services-heading">
       <div class="container">
         <div class="grid-12">
-          <div class="inquiry-info">
-            <div>
-              <h2 id="contact-heading" class="section-heading">Get in touch</h2>
-            </div>
-            <p class="body-copy">
-              Planning a shoot, a lookbook, or print licensing? Send a rough sense of your dates, location, and what you’re making. We usually reply within a couple of days.
+          <div class="col-left">
+            <h2 id="services-heading" class="section-title">Services</h2>
+            <p class="section-note">
+              Stills and video can be booked separately or combined under one production schedule.
             </p>
-
-            <div class="contact-block">
-              <div class="contact-row">
-                <span>Email</span>
-                <a href="mailto:studio@creativekairos.com">studio@creativekairos.com</a>
-              </div>
-              <div class="contact-row">
-                <span>Hours</span>
-                <strong>Monday – Friday, 9:30 – 18:00</strong>
-              </div>
-              <div class="contact-row">
-                <span>Print viewings</span>
-                <strong>By appointment</strong>
-              </div>
-              <div class="contact-row">
-                <span>Ready to schedule?</span>
-                <a href="booking.html">Open photo &amp; video booking page →</a>
-              </div>
-            </div>
           </div>
 
-          <div class="inquiry-form-col">
-            <form id="inquiryForm" class="inquiry-form" novalidate>
+          <div class="col-right">
+            <ul class="ruled-list">
+              <li>
+                <span class="ruled-list-title">Architecture &amp; interiors</span>
+                <span class="ruled-list-desc">Exterior and interior documentation for architects, builders, and spatial designers, timed to natural daylight.</span>
+              </li>
+              <li>
+                <span class="ruled-list-title">Editorial &amp; lookbooks</span>
+                <span class="ruled-list-desc">Cohesive campaign series and seasonal collections formatted for print layout, e-commerce, and digital publishing.</span>
+              </li>
+              <li>
+                <span class="ruled-list-title">Still life &amp; product</span>
+                <span class="ruled-list-desc">Studio photography for objects, ceramics, packaging, and material samples with accurate color and surface detail.</span>
+              </li>
+              <li>
+                <span class="ruled-list-title">Portraits</span>
+                <span class="ruled-list-desc">On-location and studio portraits for editorial features, founders, teams, and creative portfolios.</span>
+              </li>
+              <li>
+                <span class="ruled-list-title">Video &amp; short film</span>
+                <span class="ruled-list-desc">Brand films, interior walkthroughs, event coverage, and short vertical edits delivered alongside or independent of stills.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="section surface-soft" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-head section-head--compact">
+          <h2 id="process-heading" class="section-title">Process</h2>
+        </div>
+
+        <ol class="process-grid">
+          <li>
+            <span class="process-num">01</span>
+            <h3>Brief</h3>
+            <p>Share the subject, location, preferred timing, and whether you need photography, video, or both.</p>
+          </li>
+          <li>
+            <span class="process-num">02</span>
+            <h3>Plan</h3>
+            <p>We align on scope, shot list, light window, and deliverables, then send a clear written estimate.</p>
+          </li>
+          <li>
+            <span class="process-num">03</span>
+            <h3>Shoot</h3>
+            <p>Focused capture on location or in studio, keeping setups uncluttered so the session moves smoothly.</p>
+          </li>
+          <li>
+            <span class="process-num">04</span>
+            <h3>Deliver</h3>
+            <p>Color-checked final selects and edited video exports organized for print, web, and archive storage.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section surface-ivory" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="grid-12">
+          <div class="col-left contact-aside">
+            <h2 id="contact-heading" class="section-title">Contact</h2>
+            <p class="body-text">
+              Send a short note about your project or go straight to the booking page to request a photo or video shoot date.
+            </p>
+
+            <dl class="contact-details">
+              <div>
+                <dt>Email</dt>
+                <!-- Placeholder contact email — update here and in STUDIO_CONFIG.contactEmail in script.js -->
+                <dd><a href="mailto:studio@creativekairos.com">studio@creativekairos.com</a></dd>
+              </div>
+              <div>
+                <dt>Bookings</dt>
+                <dd><a href="booking.html" class="text-link">Open photo &amp; video booking page</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="col-right">
+            <form id="inquiryForm" class="editorial-form" novalidate>
               <div class="field">
-                <label for="clientName">Name or studio</label>
-                <input id="clientName" name="clientName" type="text" autocomplete="name" placeholder="Your name" aria-describedby="nameError" required>
+                <label for="clientName">Name</label>
+                <input id="clientName" name="clientName" type="text" autocomplete="name" aria-describedby="nameError" required>
                 <span id="nameError" class="field-error" aria-live="polite"></span>
               </div>
 
               <div class="field">
                 <label for="clientEmail">Email</label>
-                <input id="clientEmail" name="clientEmail" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="emailError" required>
+                <input id="clientEmail" name="clientEmail" type="email" autocomplete="email" aria-describedby="emailError" required>
                 <span id="emailError" class="field-error" aria-live="polite"></span>
               </div>
 
-              <div class="field">
+              <div class="field field--full">
                 <label for="projectDiscipline">Project type</label>
                 <select id="projectDiscipline" name="projectDiscipline">
-                  <option value="Architecture">Architecture &amp; interiors</option>
-                  <option value="Editorial">Lookbook &amp; editorial</option>
-                  <option value="Still life">Still life &amp; objects</option>
-                  <option value="Portrait">Portraits</option>
+                  <option value="Architecture &amp; interiors">Architecture &amp; interiors</option>
+                  <option value="Editorial &amp; lookbook">Editorial &amp; lookbook</option>
+                  <option value="Still life &amp; product">Still life &amp; product</option>
+                  <option value="Portraits">Portraits</option>
+                  <option value="Video &amp; short film">Video &amp; short film</option>
+                  <option value="Photo + Video">Photo + Video</option>
                 </select>
               </div>
 
-              <div class="field">
-                <label for="projectTimeline">Rough dates</label>
-                <input id="projectTimeline" name="projectTimeline" type="text" placeholder="e.g. Spring 2027, 2 days">
-              </div>
-
               <div class="field field--full">
-                <label for="projectBrief">Tell us about the project</label>
-                <textarea id="projectBrief" name="projectBrief" placeholder="Location, timing, what you need photographed, and where the photos will live..." aria-describedby="briefError" required></textarea>
+                <label for="projectBrief">Message</label>
+                <textarea id="projectBrief" name="projectBrief" placeholder="Location, timing, and what you need photographed or filmed..." aria-describedby="briefError" required></textarea>
                 <span id="briefError" class="field-error" aria-live="polite"></span>
               </div>
 
               <div class="form-footer">
-                <p class="form-note">Or write directly to studio@creativekairos.com.</p>
-                <button type="submit" class="btn-primary">Send message</button>
+                <p class="meta-text">Prepares an email draft on this static site.</p>
+                <button type="submit" class="btn-primary">Prepare message</button>
               </div>
 
-              <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+              <div id="formStatus" class="status-panel" role="status" aria-live="polite">
+                <p id="formStatusText"></p>
+                <div class="status-actions">
+                  <a id="contactMailtoLink" class="btn-primary" href="mailto:studio@creativekairos.com">Open email app</a>
+                  <button type="button" id="contactCopyBtn" class="text-link text-link--button">Copy message</button>
+                </div>
+              </div>
             </form>
           </div>
         </div>
@@ -280,91 +317,77 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
-      <div class="grid-12">
-        <div class="footer-brand-col">
-          <span class="logo-frame logo-frame--footer">
-            <img src="assets/creative-kairos-logo.png" alt="Creative Kairos official logo" width="64" height="64">
+      <div class="grid-12 footer-grid">
+        <div class="footer-brand">
+          <span class="logo-mat logo-mat--footer">
+            <img src="assets/creative-kairos-logo.png" alt="Creative Kairos official logo" width="52" height="52">
           </span>
-          <div class="footer-company-info">
-            <h2>Lumière House</h2>
-            <p>
-              Independent photography studio for architecture, lookbooks, still life, and portraits. Part of Creative Kairos.
-            </p>
+          <div>
+            <p class="footer-name">Lumière House</p>
+            <p class="footer-sub">Photography &amp; video studio by Creative Kairos.</p>
           </div>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-heading">Site</h3>
+          <h3 class="footer-label">Navigation</h3>
           <ul class="footer-links">
             <li><a href="#work">Work</a></li>
             <li><a href="#index">Index</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="booking.html">Book a shoot</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#process">Process</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-heading">Focus</h3>
+          <h3 class="footer-label">Contact</h3>
           <ul class="footer-links">
-            <li>Architecture</li>
-            <li>Lookbooks</li>
-            <li>Still life</li>
-            <li>Portraits</li>
-          </ul>
-        </div>
-
-        <div class="footer-col--wide">
-          <h3 class="footer-heading">Studio</h3>
-          <ul class="footer-links">
+            <li><a href="booking.html">Book a shoot</a></li>
+            <li><a href="#contact">Send a message</a></li>
             <li><a href="mailto:studio@creativekairos.com">studio@creativekairos.com</a></li>
-            <li>Worldwide commissions</li>
-            <li>Print editions by request</li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
         <span>© 2026 Lumière House · Creative Kairos</span>
-        <span>Available for assignments worldwide.</span>
+        <span>Temporary placeholder imagery pending original studio archive.</span>
       </div>
     </div>
   </footer>
 
-  <!-- Lightbox Viewer -->
+  <!-- Exhibition Viewer (Lightbox) -->
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lbTitle">
     <div class="lightbox-bar">
-      <span id="lbCounter">01 / 07</span>
+      <span id="lbCounter" class="meta-text">01 / 05</span>
       <div class="lightbox-controls">
-        <button type="button" id="lbPrev" class="lb-btn" aria-label="Previous photo">Prev</button>
-        <button type="button" id="lbNext" class="lb-btn" aria-label="Next photo">Next</button>
+        <button type="button" id="lbPrev" class="lb-btn" aria-label="Previous image">Previous</button>
+        <button type="button" id="lbNext" class="lb-btn" aria-label="Next image">Next</button>
         <button type="button" id="lbClose" class="lb-btn" aria-label="Close viewer">Close</button>
       </div>
     </div>
 
     <div class="lightbox-body">
       <div class="lightbox-stage">
-        <img id="lbImage" src="" alt="">
+        <img id="lbImage" src="" alt="" decoding="async">
       </div>
 
       <div class="lightbox-sheet">
         <div>
-          <span id="lbPlateId" class="lightbox-eyebrow">01 · 2026</span>
+          <span id="lbPlateId" class="meta-text">01</span>
           <h3 id="lbTitle"></h3>
         </div>
-        <p id="lbCaption" class="lightbox-caption"></p>
+        <p id="lbCaption" class="body-text"></p>
 
-        <dl class="tech-sheet">
-          <dt>Client</dt>
-          <dd id="lbClient"></dd>
-          <dt>Type</dt>
+        <dl class="spec-table">
+          <dt>Category</dt>
           <dd id="lbDiscipline"></dd>
-          <dt>Location</dt>
-          <dd id="lbLocation"></dd>
-          <dt>Camera</dt>
+          <dt>Format</dt>
           <dd id="lbFormat"></dd>
           <dt>Light</dt>
           <dd id="lbLighting"></dd>
+          <dt>Status</dt>
+          <dd id="lbStatus"></dd>
         </dl>
       </div>
     </div>
