@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Creative Kairos — Lookbook, Project Index & Lightbox
+   Lumière House (by Creative Kairos) — Lookbook, Project Index & Lightbox
    ========================================================================== */
 
 const STUDIO_PLATES = [
@@ -124,7 +124,7 @@ function getFilteredPlates() {
 function makeFallbackSvg(plateId, title) {
   const safeId = escapeXml(plateId);
   const safeTitle = escapeXml(title);
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#E6DEC8"/><rect x="48" y="48" width="1104" height="704" fill="none" stroke="#C9BFA9" stroke-width="2"/><text x="80" y="110" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#5A4F46">${safeId} · Creative Kairos</text><text x="80" y="700" font-family="Georgia, serif" font-size="34" fill="#231C17">${safeTitle}</text></svg>`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#E6DEC8"/><rect x="48" y="48" width="1104" height="704" fill="none" stroke="#C9BFA9" stroke-width="2"/><text x="80" y="110" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#5A4F46">${safeId} · Lumière House</text><text x="80" y="700" font-family="Georgia, serif" font-size="34" fill="#231C17">${safeTitle}</text></svg>`;
   return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
 }
 
