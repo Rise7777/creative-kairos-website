@@ -1,111 +1,84 @@
 /* ==========================================================================
-   Lumière House (by Creative Kairos) — Lookbook, Project Index & Lightbox
+   Lumière House (by Creative Kairos)
+   Site Configuration, Portfolio Exhibition, Filter, Lightbox & Contact
+   --------------------------------------------------------------------------
+   To replace placeholder images with real studio work:
+   Update the `image`, `title`, `format`, `lighting`, `caption`, and `status`
+   fields inside STUDIO_CONFIG.projects below.
    ========================================================================== */
 
-const STUDIO_PLATES = [
-  {
-    id: "01",
-    title: "Courtyard House",
-    client: "Mendes & Partners",
-    discipline: "Architecture",
-    year: "2026",
-    location: "Lisbon",
-    format: "Medium format digital, 45mm",
-    lighting: "Early morning daylight",
-    layout: "wide-left",
-    ratio: "ratio-landscape",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
-    caption: "We spent three quiet mornings outside the house waiting for the low sun to trace the courtyard walls and stonework."
-  },
-  {
-    id: "02",
-    title: "Summer Lookbook",
-    client: "Nora & Co.",
-    discipline: "Editorial",
-    year: "2026",
-    location: "Milan",
-    format: "Medium format digital, 55mm",
-    lighting: "Open shade & afternoon sun",
-    layout: "tall-right",
-    ratio: "ratio-portrait",
-    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1100&q=85",
-    caption: "A relaxed, color-forward lookbook photographed outdoors in warm afternoon light."
-  },
-  {
-    id: "03",
-    title: "Tableware Series",
-    client: "Taro Ceramics",
-    discipline: "Still life",
-    year: "2026",
-    location: "Studio A",
-    format: "Medium format digital, 120mm",
-    lighting: "Soft overhead window light",
-    layout: "tall-left",
-    ratio: "ratio-portrait",
-    image: "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1100&q=85",
-    caption: "Catalog photos of hand-thrown stoneware, letting the raw clay texture and glazes speak for themselves."
-  },
-  {
-    id: "04",
-    title: "Oak & Concrete Home",
-    client: "Nordic Build Journal",
-    discipline: "Architecture",
-    year: "2025",
-    location: "Copenhagen",
-    format: "4×5 film, Portra 160",
-    lighting: "Overcast daylight through skylights",
-    layout: "wide-right",
-    ratio: "ratio-landscape",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-    caption: "Photographed on an overcast afternoon before move-in day to keep the wood tones calm and even."
-  },
-  {
-    id: "05",
-    title: "Helena in the Studio",
-    client: "Weekend Edition",
-    discipline: "Portrait",
-    year: "2025",
-    location: "Stockholm",
-    format: "Medium format film, 80mm",
-    lighting: "Single north window",
-    layout: "half-left",
-    ratio: "ratio-portrait",
-    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1100&q=85",
-    caption: "A quick afternoon sitting next to a tall workshop window between finishing pieces."
-  },
-  {
-    id: "06",
-    title: "Linen & Glass",
-    client: "Bramble Home",
-    discipline: "Still life",
-    year: "2025",
-    location: "Studio B",
-    format: "Medium format digital, 90mm",
-    lighting: "Directional side light",
-    layout: "half-right",
-    ratio: "ratio-landscape",
-    image: "https://images.unsplash.com/photo-1544457070-4cd773b4d71e?auto=format&fit=crop&w=1300&q=85",
-    caption: "Simple studies of glass, linen folds, and warm morning shadows for a small home goods launch."
-  },
-  {
-    id: "07",
-    title: "House Above the Bay",
-    client: "Diaz Architecture",
-    discipline: "Editorial",
-    year: "2025",
-    location: "Mallorca",
-    format: "Medium format digital, 38mm",
-    lighting: "Late afternoon coastal light",
-    layout: "center-feature",
-    ratio: "ratio-wide",
-    image: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1600&q=85",
-    caption: "Two days following the sea breeze through open terraces and quiet concrete rooms."
-  }
-];
+const STUDIO_CONFIG = {
+  brandName: "Lumière House",
+  parentCompany: "Creative Kairos",
+  contactEmail: "studio@creativekairos.com", // Replace with live studio email
+  projects: [
+    {
+      id: "01",
+      title: "Exterior & daylight study",
+      category: "Architecture",
+      format: "Landscape · 3:2",
+      lighting: "Direct morning light",
+      status: "Placeholder",
+      layout: "wide-left",
+      ratio: "ratio-landscape",
+      image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
+      caption: "Temporary reference image demonstrating wide architectural framing and morning shadow placement. Replace with an original studio project."
+    },
+    {
+      id: "02",
+      title: "Editorial color & movement",
+      category: "Editorial",
+      format: "Portrait · 4:5",
+      lighting: "Outdoor afternoon light",
+      status: "Placeholder",
+      layout: "narrow-right",
+      ratio: "ratio-portrait",
+      image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1100&q=85",
+      caption: "Temporary reference image demonstrating vertical lookbook pacing beside wide horizontal plates. Replace with an original studio project."
+    },
+    {
+      id: "03",
+      title: "Surface & ceramic study",
+      category: "Still life",
+      format: "Portrait · 4:5",
+      lighting: "Soft diffused studio light",
+      status: "Placeholder",
+      layout: "narrow-left",
+      ratio: "ratio-portrait",
+      image: "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1100&q=85",
+      caption: "Temporary reference image demonstrating object texture and quiet tonal separation. Replace with an original studio project."
+    },
+    {
+      id: "04",
+      title: "Interior space & volume",
+      category: "Architecture",
+      format: "Landscape · 3:2",
+      lighting: "Overcast daylight",
+      status: "Placeholder",
+      layout: "wide-right",
+      ratio: "ratio-landscape",
+      image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      caption: "Temporary reference image demonstrating balanced interior exposure and architectural line control. Replace with an original studio project."
+    },
+    {
+      id: "05",
+      title: "Natural light portrait study",
+      category: "Portrait",
+      format: "Wide · 16:10",
+      lighting: "Window light",
+      status: "Placeholder",
+      layout: "center-wide",
+      ratio: "ratio-wide",
+      image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1400&q=85",
+      caption: "Temporary reference image demonstrating restrained portrait framing and skin-tone balance. Replace with an original studio project."
+    }
+  ]
+};
 
 let activeFilter = "All";
 let currentLightboxIndex = 0;
 let lastFocusedTrigger = null;
+let lastContactSummary = "";
 
 function escapeXml(value) {
   return String(value)
@@ -116,30 +89,30 @@ function escapeXml(value) {
     .replace(/'/g, "&#39;");
 }
 
-function getFilteredPlates() {
-  if (activeFilter === "All") return STUDIO_PLATES;
-  return STUDIO_PLATES.filter((item) => item.discipline === activeFilter);
+function getFilteredProjects() {
+  if (activeFilter === "All") return STUDIO_CONFIG.projects;
+  return STUDIO_CONFIG.projects.filter((item) => item.category === activeFilter);
 }
 
-function makeFallbackSvg(plateId, title) {
-  const safeId = escapeXml(plateId);
+function makeFallbackSvg(id, title) {
+  const safeId = escapeXml(id);
   const safeTitle = escapeXml(title);
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#E6DEC8"/><rect x="48" y="48" width="1104" height="704" fill="none" stroke="#C9BFA9" stroke-width="2"/><text x="80" y="110" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#5A4F46">${safeId} · Lumière House</text><text x="80" y="700" font-family="Georgia, serif" font-size="34" fill="#231C17">${safeTitle}</text></svg>`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#EAE6DC"/><rect x="48" y="48" width="1104" height="704" fill="none" stroke="#89867D" stroke-width="1.5"/><text x="80" y="108" font-family="Arial, sans-serif" font-size="22" fill="#636159">${safeId} · Lumière House (Placeholder)</text><text x="80" y="704" font-family="Georgia, serif" font-size="36" fill="#24231F">${safeTitle}</text></svg>`;
   return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
 }
 
-function createTextElement(tag, className, text) {
+function createTextEl(tag, className, text) {
   const el = document.createElement(tag);
   if (className) el.className = className;
   el.textContent = text;
   return el;
 }
 
-function attachFallback(img, plateId, title) {
+function attachFallback(img, id, title) {
   img.addEventListener(
     "error",
     () => {
-      img.src = makeFallbackSvg(plateId, title);
+      img.src = makeFallbackSvg(id, title);
     },
     { once: true }
   );
@@ -147,34 +120,34 @@ function attachFallback(img, plateId, title) {
 
 function initHero() {
   const heroImg = document.getElementById("heroPlateImg");
-  if (heroImg) {
-    attachFallback(heroImg, "01", "Courtyard House");
+  const first = STUDIO_CONFIG.projects[0];
+  if (heroImg && first) {
+    attachFallback(heroImg, first.id, first.title);
   }
-  const heroTrigger = document.getElementById("heroPlateTrigger");
-  if (heroTrigger) {
-    heroTrigger.addEventListener("click", () => {
+  const trigger = document.getElementById("heroPlateTrigger");
+  if (trigger && first) {
+    trigger.addEventListener("click", () => {
       activeFilter = "All";
       syncFilterButtons();
-      renderLookbook();
-      renderArchiveTable();
-      openLightboxById("01", heroTrigger);
+      renderExhibition();
+      renderIndexTable();
+      openLightboxById(first.id, trigger);
     });
   }
 }
 
-function renderLookbook() {
+function renderExhibition() {
   const grid = document.getElementById("lookbookGrid");
-  const plates = getFilteredPlates();
   if (!grid) return;
-
+  const projects = getFilteredProjects();
   grid.replaceChildren();
 
-  plates.forEach((plate, idx) => {
+  projects.forEach((project, idx) => {
     const figure = document.createElement("figure");
-    figure.className = "work-card";
+    figure.className = "work-item";
     const layoutKey =
       activeFilter === "All"
-        ? plate.layout
+        ? project.layout
         : idx % 2 === 0
           ? "half-left"
           : "half-right";
@@ -182,74 +155,76 @@ function renderLookbook() {
 
     const btn = document.createElement("button");
     btn.type = "button";
-    btn.className = "work-trigger";
-    btn.setAttribute("aria-label", `View ${plate.title}, project ${plate.id}`);
-    btn.addEventListener("click", () => openLightboxById(plate.id, btn));
+    btn.className = "image-trigger";
+    btn.setAttribute("aria-label", `Inspect ${project.title}, study ${project.id}`);
+    btn.addEventListener("click", () => openLightboxById(project.id, btn));
 
     const frame = document.createElement("div");
-    frame.className = `plate-frame ${plate.ratio}`;
+    frame.className = `media-frame ${project.ratio}`;
 
     const img = document.createElement("img");
-    img.src = plate.image;
-    img.alt = `${plate.title} — ${plate.client}`;
+    img.src = project.image;
+    img.alt = `${project.title} — ${project.category} placeholder image`;
     img.loading = "lazy";
-    attachFallback(img, plate.id, plate.title);
+    img.decoding = "async";
+    attachFallback(img, project.id, project.title);
 
     frame.appendChild(img);
     btn.appendChild(frame);
 
-    const metaBar = document.createElement("div");
-    metaBar.className = "work-meta-bar";
-    metaBar.appendChild(createTextElement("span", "work-title", plate.title));
-    metaBar.appendChild(createTextElement("span", "work-plate-no", plate.id));
+    const meta = document.createElement("div");
+    meta.className = "work-meta";
+    meta.appendChild(createTextEl("span", "work-title", project.title));
+    meta.appendChild(createTextEl("span", "work-number", project.id));
 
-    const subMeta = document.createElement("div");
-    subMeta.className = "work-submeta";
-    subMeta.appendChild(createTextElement("span", "", `${plate.client}, ${plate.location}`));
-    subMeta.appendChild(createTextElement("span", "", plate.year));
+    const sub = createTextEl(
+      "div",
+      "work-sub",
+      `${project.category} · ${project.status}`
+    );
 
-    btn.appendChild(metaBar);
-    btn.appendChild(subMeta);
+    btn.appendChild(meta);
+    btn.appendChild(sub);
     figure.appendChild(btn);
     grid.appendChild(figure);
   });
 }
 
-function renderArchiveTable() {
+function renderIndexTable() {
   const tbody = document.getElementById("archiveBody");
   const countEl = document.getElementById("archiveCount");
-  const plates = getFilteredPlates();
   if (!tbody) return;
 
+  const projects = getFilteredProjects();
   tbody.replaceChildren();
+
   if (countEl) {
-    countEl.textContent = `${plates.length} ${plates.length === 1 ? "project" : "projects"}`;
+    countEl.textContent = `${projects.length} ${projects.length === 1 ? "entry" : "entries"}`;
   }
 
-  plates.forEach((plate) => {
+  projects.forEach((project) => {
     const tr = document.createElement("tr");
-    tr.className = "archive-row";
+    tr.className = "index-row";
     tr.tabIndex = 0;
     tr.setAttribute("role", "button");
-    tr.setAttribute("aria-label", `Open details for ${plate.title}`);
+    tr.setAttribute("aria-label", `Open details for ${project.title}`);
 
-    tr.appendChild(createTextElement("td", "", plate.id));
-    tr.appendChild(createTextElement("td", "col-project", plate.title));
-    tr.appendChild(createTextElement("td", "", plate.client));
-    tr.appendChild(createTextElement("td", "", plate.discipline));
-    tr.appendChild(createTextElement("td", "", plate.location));
-    tr.appendChild(createTextElement("td", "", plate.year));
+    tr.appendChild(createTextEl("td", "", project.id));
+    tr.appendChild(createTextEl("td", "col-title", project.title));
+    tr.appendChild(createTextEl("td", "", project.category));
+    tr.appendChild(createTextEl("td", "", project.format));
+    tr.appendChild(createTextEl("td", "", project.status));
 
-    const actionCell = document.createElement("td");
-    actionCell.className = "col-action";
-    actionCell.appendChild(createTextElement("span", "archive-view-cue", "View"));
-    tr.appendChild(actionCell);
+    const actionTd = document.createElement("td");
+    actionTd.className = "col-action";
+    actionTd.appendChild(createTextEl("span", "view-label", "View"));
+    tr.appendChild(actionTd);
 
-    tr.addEventListener("click", () => openLightboxById(plate.id, tr));
+    tr.addEventListener("click", () => openLightboxById(project.id, tr));
     tr.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        openLightboxById(plate.id, tr);
+        openLightboxById(project.id, tr);
       }
     });
 
@@ -258,10 +233,10 @@ function renderArchiveTable() {
 }
 
 function syncFilterButtons() {
-  document.querySelectorAll(".filter-btn").forEach((b) => {
-    const active = (b.dataset.filter || "All") === activeFilter;
-    b.classList.toggle("is-active", active);
-    b.setAttribute("aria-pressed", String(active));
+  document.querySelectorAll(".filter-btn").forEach((btn) => {
+    const active = (btn.dataset.filter || "All") === activeFilter;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-pressed", String(active));
   });
 }
 
@@ -270,53 +245,51 @@ function initFilters() {
     btn.addEventListener("click", () => {
       activeFilter = btn.dataset.filter || "All";
       syncFilterButtons();
-      renderLookbook();
-      renderArchiveTable();
+      renderExhibition();
+      renderIndexTable();
     });
   });
 }
 
-/* Lightbox */
+/* Exhibition Viewer (Lightbox) */
 const lightboxEl = document.getElementById("lightbox");
 const lbImg = document.getElementById("lbImage");
 const lbCounter = document.getElementById("lbCounter");
 const lbPlateId = document.getElementById("lbPlateId");
 const lbTitle = document.getElementById("lbTitle");
 const lbCaption = document.getElementById("lbCaption");
-const lbClient = document.getElementById("lbClient");
 const lbDiscipline = document.getElementById("lbDiscipline");
-const lbLocation = document.getElementById("lbLocation");
 const lbFormat = document.getElementById("lbFormat");
 const lbLighting = document.getElementById("lbLighting");
+const lbStatus = document.getElementById("lbStatus");
 
 function populateLightbox(index) {
-  const plates = getFilteredPlates();
-  if (!plates.length || !lbImg) return;
-  currentLightboxIndex = (index + plates.length) % plates.length;
-  const plate = plates[currentLightboxIndex];
+  const projects = getFilteredProjects();
+  if (!projects.length || !lbImg) return;
+  currentLightboxIndex = (index + projects.length) % projects.length;
+  const project = projects[currentLightboxIndex];
 
   lbImg.onerror = () => {
     lbImg.onerror = null;
-    lbImg.src = makeFallbackSvg(plate.id, plate.title);
+    lbImg.src = makeFallbackSvg(project.id, project.title);
   };
-  lbImg.src = plate.image;
-  lbImg.alt = `${plate.title} — ${plate.client}`;
+  lbImg.src = project.image;
+  lbImg.alt = `${project.title} — ${project.category} placeholder image`;
 
-  lbCounter.textContent = `${String(currentLightboxIndex + 1).padStart(2, "0")} / ${String(plates.length).padStart(2, "0")}`;
-  lbPlateId.textContent = `${plate.id} · ${plate.year}`;
-  lbTitle.textContent = plate.title;
-  lbCaption.textContent = plate.caption;
-  lbClient.textContent = plate.client;
-  lbDiscipline.textContent = plate.discipline;
-  lbLocation.textContent = `${plate.location}, ${plate.year}`;
-  lbFormat.textContent = plate.format;
-  lbLighting.textContent = plate.lighting;
+  lbCounter.textContent = `${String(currentLightboxIndex + 1).padStart(2, "0")} / ${String(projects.length).padStart(2, "0")}`;
+  lbPlateId.textContent = `Study ${project.id}`;
+  lbTitle.textContent = project.title;
+  lbCaption.textContent = project.caption;
+  lbDiscipline.textContent = project.category;
+  lbFormat.textContent = project.format;
+  lbLighting.textContent = project.lighting;
+  lbStatus.textContent = `${project.status} — replace in script.js`;
 }
 
 function openLightboxById(id, triggerEl) {
   if (!lightboxEl) return;
-  const plates = getFilteredPlates();
-  const idx = plates.findIndex((p) => p.id === id);
+  const projects = getFilteredProjects();
+  const idx = projects.findIndex((p) => p.id === id);
   lastFocusedTrigger = triggerEl || document.activeElement;
   populateLightbox(idx >= 0 ? idx : 0);
   lightboxEl.classList.add("is-open");
@@ -344,16 +317,8 @@ function initLightbox() {
   const nextBtn = document.getElementById("lbNext");
 
   if (closeBtn) closeBtn.addEventListener("click", closeLightbox);
-  if (prevBtn) {
-    prevBtn.addEventListener("click", () =>
-      populateLightbox(currentLightboxIndex - 1)
-    );
-  }
-  if (nextBtn) {
-    nextBtn.addEventListener("click", () =>
-      populateLightbox(currentLightboxIndex + 1)
-    );
-  }
+  if (prevBtn) prevBtn.addEventListener("click", () => populateLightbox(currentLightboxIndex - 1));
+  if (nextBtn) nextBtn.addEventListener("click", () => populateLightbox(currentLightboxIndex + 1));
 
   lightboxEl.addEventListener("click", (e) => {
     if (e.target === lightboxEl || e.target.classList.contains("lightbox-body")) {
@@ -393,7 +358,7 @@ function initLightbox() {
   });
 }
 
-/* Mobile Nav */
+/* Mobile Navigation */
 function initMobileNav() {
   const toggle = document.getElementById("navToggle");
   const nav = document.getElementById("siteNav");
@@ -404,14 +369,8 @@ function initMobileNav() {
     toggle.setAttribute("aria-expanded", String(open));
   };
 
-  toggle.addEventListener("click", () => {
-    setOpen(!nav.classList.contains("is-open"));
-  });
-
-  nav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => setOpen(false));
-  });
-
+  toggle.addEventListener("click", () => setOpen(!nav.classList.contains("is-open")));
+  nav.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => setOpen(false)));
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && nav.classList.contains("is-open")) {
       setOpen(false);
@@ -420,25 +379,23 @@ function initMobileNav() {
   });
 }
 
-/* Active Section Nav Highlight */
+/* Active Section Nav Indicator */
 function initActiveNav() {
-  const navLinks = Array.from(document.querySelectorAll(".site-nav a[href^='#']"));
-  if (!navLinks.length || typeof IntersectionObserver === "undefined") return;
-
-  const sections = navLinks
-    .map((link) => document.getElementById(link.getAttribute("href").slice(1)))
+  const links = Array.from(document.querySelectorAll(".site-nav a[href^='#']"));
+  if (!links.length || typeof IntersectionObserver === "undefined") return;
+  const sections = links
+    .map((a) => document.getElementById(a.getAttribute("href").slice(1)))
     .filter(Boolean);
-
   if (!sections.length) return;
 
   const observer = new IntersectionObserver(
     (entries) => {
       const visible = entries
-        .filter((entry) => entry.isIntersecting)
+        .filter((e) => e.isIntersecting)
         .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
       if (!visible.length) return;
       const activeId = visible[0].target.id;
-      navLinks.forEach((link) => {
+      links.forEach((link) => {
         if (link.getAttribute("href") === `#${activeId}`) {
           link.setAttribute("aria-current", "true");
         } else {
@@ -452,42 +409,45 @@ function initActiveNav() {
   sections.forEach((section) => observer.observe(section));
 }
 
-/* Gentle Scroll Reveal */
-function initReveal() {
-  if (
-    typeof IntersectionObserver === "undefined" ||
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches
-  ) {
-    return;
-  }
-
-  const targets = document.querySelectorAll(
-    ".section-header-row, .archive-intro, .about-grid, .inquiry-info, .inquiry-form-col"
-  );
-  if (!targets.length) return;
-
-  targets.forEach((el) => el.classList.add("reveal"));
-
-  const observer = new IntersectionObserver(
-    (entries, obs) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          obs.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.04, rootMargin: "0px 0px -24px 0px" }
-  );
-
-  targets.forEach((el) => observer.observe(el));
-}
-
-/* Contact Form Validation */
-function initInquiryForm() {
+/* Contact Form with Email Handoff & Copy */
+function initContactForm() {
   const form = document.getElementById("inquiryForm");
-  const status = document.getElementById("formStatus");
-  if (!form || !status) return;
+  const statusPanel = document.getElementById("formStatus");
+  const statusText = document.getElementById("formStatusText");
+  const mailtoLink = document.getElementById("contactMailtoLink");
+  const copyBtn = document.getElementById("contactCopyBtn");
+  if (!form || !statusPanel || !statusText || !mailtoLink) return;
+
+  if (copyBtn) {
+    copyBtn.addEventListener("click", async () => {
+      if (!lastContactSummary) return;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(lastContactSummary);
+          copyBtn.textContent = "Copied";
+          window.setTimeout(() => {
+            copyBtn.textContent = "Copy message";
+          }, 2200);
+          return;
+        }
+      } catch {
+        // Fallback below
+      }
+      const temp = document.createElement("textarea");
+      temp.value = lastContactSummary;
+      temp.setAttribute("readonly", "");
+      temp.style.position = "absolute";
+      temp.style.left = "-9999px";
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand("copy");
+      document.body.removeChild(temp);
+      copyBtn.textContent = "Copied";
+      window.setTimeout(() => {
+        copyBtn.textContent = "Copy message";
+      }, 2200);
+    });
+  }
 
   form.addEventListener("submit", (e) => {
     e.preventDefault();
@@ -501,13 +461,12 @@ function initInquiryForm() {
     const emailErr = document.getElementById("emailError");
     const briefErr = document.getElementById("briefError");
 
-    const clearField = (input, errEl) => {
-      errEl.textContent = "";
+    const clearField = (input, err) => {
+      err.textContent = "";
       input.removeAttribute("aria-invalid");
     };
-
-    const failField = (input, errEl, message) => {
-      errEl.textContent = message;
+    const failField = (input, err, msg) => {
+      err.textContent = msg;
       input.setAttribute("aria-invalid", "true");
       if (!firstInvalid) firstInvalid = input;
     };
@@ -516,43 +475,46 @@ function initInquiryForm() {
     clearField(email, emailErr);
     clearField(brief, briefErr);
 
-    if (!name.value.trim()) {
-      failField(name, nameErr, "Please add your name or studio.");
-    }
-
+    if (!name.value.trim()) failField(name, nameErr, "Please enter your name.");
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
       failField(email, emailErr, "Please enter a valid email address.");
     }
-
-    if (brief.value.trim().length < 20) {
-      failField(
-        brief,
-        briefErr,
-        "Share a sentence or two about the shoot (at least 20 characters)."
-      );
+    if (brief.value.trim().length < 15) {
+      failField(brief, briefErr, "Please add a short message (at least 15 characters).");
     }
 
     if (firstInvalid) {
-      status.classList.remove("is-visible");
+      statusPanel.classList.remove("is-visible");
       firstInvalid.focus();
       return;
     }
 
     const discipline = document.getElementById("projectDiscipline").value;
-    status.textContent = `Thanks, ${name.value.trim()}. Your note about ${discipline.toLowerCase()} was validated here — since this is a static site, no email was sent yet. Write to studio@creativekairos.com directly to reach us.`;
-    status.classList.add("is-visible");
-    form.reset();
+    lastContactSummary = [
+      `Inquiry — ${STUDIO_CONFIG.brandName} (${STUDIO_CONFIG.parentCompany})`,
+      `Name: ${name.value.trim()}`,
+      `Email: ${email.value.trim()}`,
+      `Project type: ${discipline}`,
+      "",
+      brief.value.trim()
+    ].join("\n");
+
+    const subject = encodeURIComponent(`${discipline} inquiry — ${name.value.trim()}`);
+    const body = encodeURIComponent(lastContactSummary);
+    mailtoLink.href = `mailto:${STUDIO_CONFIG.contactEmail}?subject=${subject}&body=${body}`;
+
+    statusText.textContent = `Message ready for ${name.value.trim()}. Static hosting cannot send email automatically, so use the button below to open your email app or copy your message.`;
+    statusPanel.classList.add("is-visible");
   });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
   initHero();
-  renderLookbook();
-  renderArchiveTable();
+  renderExhibition();
+  renderIndexTable();
   initFilters();
   initLightbox();
   initMobileNav();
   initActiveNav();
-  initReveal();
-  initInquiryForm();
+  initContactForm();
 });
