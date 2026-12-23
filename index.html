@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Kairos — Editorial &amp; Architectural Photography Studio</title>
+  <meta name="description" content="Creative Kairos is an independent photography studio producing editorial lookbooks, architectural documentation, still life, and portraiture.">
+  <link rel="icon" type="image/png" href="assets/creative-kairos-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Creative Kairos home">
+        <span class="logo-frame logo-frame--nav">
+          <img src="assets/creative-kairos-logo.png" alt="Creative Kairos official logo" width="40" height="40">
+        </span>
+        <span class="brand-meta">
+          <span class="brand-name">Creative Kairos</span>
+          <span class="brand-sub">Photography studio</span>
+        </span>
+      </a>
+
+      <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
+
+      <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
+        <a href="#work">Selected work</a>
+        <a href="#archive">Archive</a>
+        <a href="#practice">Practice</a>
+        <a href="#inquiries">Inquiries</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Editorial Composition (Warm Ivory) -->
+    <section class="hero band-ivory" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-top-meta">
+          <span>Issue 08 · Studio portfolio &amp; commission index</span>
+          <span>Architecture · Editorial · Still life · Portraiture</span>
+          <span>Available Q1–Q2 2027</span>
+        </div>
+
+        <div class="grid-12">
+          <div class="hero-copy-col">
+            <div>
+              <span class="meta-label">Creative Kairos photography studio</span>
+              <h1 id="hero-title" class="editorial-title hero-headline">
+                Measured photography for architecture, fashion lookbooks, and material culture.
+              </h1>
+              <p class="body-copy hero-statement">
+                We work on long-form commissions for architectural practices, independent labels, and print publications. Every assignment is approached with daylight discipline, large- and medium-format capture, and archival color management.
+              </p>
+              <div class="hero-actions">
+                <a href="#work" class="btn-primary">View selected plates</a>
+                <a href="#inquiries" class="btn-link">Request booking sheet</a>
+              </div>
+            </div>
+
+            <dl class="hero-specs">
+              <div class="spec-item">
+                <dt>Capture formats</dt>
+                <dd>Medium format digital &amp; 4x5 film</dd>
+              </div>
+              <div class="spec-item">
+                <dt>Representation</dt>
+                <dd>Direct studio commissions</dd>
+              </div>
+              <div class="spec-item">
+                <dt>Print &amp; archive</dt>
+                <dd>ICC-profiled fine art proofs</dd>
+              </div>
+              <div class="spec-item">
+                <dt>Location</dt>
+                <dd>Studio &amp; international travel</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-media-col">
+            <figure class="hero-figure">
+              <div class="plate-frame hero-plate">
+                <img
+                  id="heroPlateImg"
+                  src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85"
+                  alt="Travertine courtyard facade in morning light photographed by Creative Kairos"
+                  width="1600"
+                  height="1200"
+                >
+              </div>
+              <figcaption class="editorial-caption">
+                <span class="caption-title">Plate CK-01 · Casa Solis travertine pavilion</span>
+                <span>Lisbon, 2026 · Phase One IQ4 150MP</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work (Champagne Beige) -->
+    <section id="work" class="section band-champagne" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header-main">
+            <span class="meta-label">01 · Selected commissions</span>
+            <h2 id="work-heading" class="section-heading">Selected work</h2>
+          </div>
+          <div class="section-header-aside">
+            <div class="filter-bar" role="group" aria-label="Filter commissions by discipline">
+              <button type="button" class="filter-btn is-active" data-filter="All" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-filter="Editorial" aria-pressed="false">Editorial</button>
+              <button type="button" class="filter-btn" data-filter="Architecture" aria-pressed="false">Architecture</button>
+              <button type="button" class="filter-btn" data-filter="Still life" aria-pressed="false">Still life</button>
+              <button type="button" class="filter-btn" data-filter="Portrait" aria-pressed="false">Portrait</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="lookbookGrid" class="lookbook-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Commission Archive (Warm Ivory) -->
+    <section id="archive" class="section band-ivory" aria-labelledby="archive-heading">
+      <div class="container">
+        <div class="archive-intro">
+          <div>
+            <span class="meta-label">02 · Index</span>
+            <h2 id="archive-heading" class="section-heading">Commission archive</h2>
+          </div>
+          <span id="archiveCount" class="archive-count">7 commissions listed</span>
+        </div>
+
+        <div class="archive-table-wrap">
+          <table class="archive-table">
+            <thead>
+              <tr>
+                <th scope="col">Plate</th>
+                <th scope="col">Project</th>
+                <th scope="col">Client</th>
+                <th scope="col">Discipline</th>
+                <th scope="col">Location</th>
+                <th scope="col">Year</th>
+                <th scope="col"><span class="sr-only">Action</span></th>
+              </tr>
+            </thead>
+            <tbody id="archiveBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Practice & Brand Colophon (Champagne Beige) -->
+    <section id="practice" class="section band-champagne" aria-labelledby="practice-heading">
+      <div class="container">
+        <div class="grid-12">
+          <div class="practice-lead">
+            <span class="meta-label">03 · Studio practice</span>
+            <h2 id="practice-heading" class="section-heading">
+              Editorial rigor from pre-production to final print proof.
+            </h2>
+
+            <div class="brand-colophon">
+              <span class="logo-frame logo-frame--colophon">
+                <img src="assets/creative-kairos-logo.png" alt="Creative Kairos brand mark" width="56" height="56">
+              </span>
+              <div class="colophon-text">
+                <h3>Creative Kairos</h3>
+                <p>Owning studio &amp; creative production house overseeing photographic commissions, art direction, and archival print editions.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="practice-body">
+            <p class="body-copy">
+              Creative Kairos operates as a dedicated photography practice built around clarity of framing, controlled lighting, and honest material rendering. Rather than relying on heavy post-production, we resolve composition, color temperature, and tonal balance in camera.
+            </p>
+            <p class="body-copy">
+              Every project begins with a technical light study and shot architecture aligned with the client's editorial calendar, exhibition catalog, or digital lookbook. We deliver calibrated masters ready for offset print, museum exhibition, and web publication.
+            </p>
+
+            <div class="practice-columns">
+              <div>
+                <h3 class="practice-list-title">Disciplines</h3>
+                <ul class="clean-list">
+                  <li>Architectural &amp; interior monographs</li>
+                  <li>Fashion lookbooks &amp; campaign series</li>
+                  <li>Object, ceramic &amp; packaging still life</li>
+                  <li>Environmental &amp; studio portraiture</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="practice-list-title">Production standards</h3>
+                <ul class="clean-list">
+                  <li>Phase One IQ4 150MP &amp; 4x5 large format</li>
+                  <li>Location scouting &amp; daylight charting</li>
+                  <li>In-house color grading &amp; soft proofing</li>
+                  <li>Global usage licensing &amp; archive storage</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commission Inquiries (Warm Ivory) -->
+    <section id="inquiries" class="section band-ivory" aria-labelledby="inquiries-heading">
+      <div class="container">
+        <div class="grid-12">
+          <div class="inquiry-info">
+            <div>
+              <span class="meta-label">04 · Booking &amp; licensing</span>
+              <h2 id="inquiries-heading" class="section-heading">Commission inquiries</h2>
+            </div>
+            <p class="body-copy">
+              For commercial commissions, editorial assignments, or print licensing, share an outline of your schedule, location, and deliverables. Production estimates are prepared within two business days.
+            </p>
+
+            <div class="contact-block">
+              <div class="contact-row">
+                <span>Direct studio desk</span>
+                <a href="mailto:studio@creativekairos.com">studio@creativekairos.com</a>
+              </div>
+              <div class="contact-row">
+                <span>Production &amp; bookings</span>
+                <strong>Monday – Friday, 09:30 – 18:00</strong>
+              </div>
+              <div class="contact-row">
+                <span>Print archive &amp; proofs</span>
+                <strong>Available by appointment</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="inquiry-form-col">
+            <form id="inquiryForm" class="inquiry-form" novalidate>
+              <div class="field">
+                <label for="clientName">Name or studio</label>
+                <input id="clientName" name="clientName" type="text" autocomplete="name" aria-describedby="nameError" required>
+                <span id="nameError" class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="clientEmail">Email address</label>
+                <input id="clientEmail" name="clientEmail" type="email" autocomplete="email" aria-describedby="emailError" required>
+                <span id="emailError" class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="projectDiscipline">Discipline</label>
+                <select id="projectDiscipline" name="projectDiscipline">
+                  <option value="Architecture">Architecture &amp; interiors</option>
+                  <option value="Editorial">Fashion editorial &amp; lookbook</option>
+                  <option value="Still life">Still life &amp; object study</option>
+                  <option value="Portrait">Portraiture</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="projectTimeline">Target schedule</label>
+                <input id="projectTimeline" name="projectTimeline" type="text" placeholder="e.g. March 2027, 2 shoot days">
+              </div>
+
+              <div class="field field--full">
+                <label for="projectBrief">Project brief &amp; deliverables</label>
+                <textarea id="projectBrief" name="projectBrief" placeholder="Location, number of final plates, print or digital usage..." aria-describedby="briefError" required></textarea>
+                <span id="briefError" class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-footer">
+                <p class="form-note">All commission briefs are kept strictly confidential.</p>
+                <button type="submit" class="btn-primary">Submit inquiry</button>
+              </div>
+
+              <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid-12">
+        <div class="footer-brand-col">
+          <span class="logo-frame logo-frame--footer">
+            <img src="assets/creative-kairos-logo.png" alt="Creative Kairos official company logo" width="72" height="72">
+          </span>
+          <div class="footer-company-info">
+            <h2>Creative Kairos</h2>
+            <p>
+              Independent photography studio specializing in editorial lookbooks, architectural documentation, still life, and portraiture.
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#work">Selected work</a></li>
+            <li><a href="#archive">Commission archive</a></li>
+            <li><a href="#practice">Studio practice</a></li>
+            <li><a href="#inquiries">Inquiries</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Disciplines</h3>
+          <ul class="footer-links">
+            <li>Architecture</li>
+            <li>Editorial lookbooks</li>
+            <li>Still life</li>
+            <li>Portraiture</li>
+          </ul>
+        </div>
+
+        <div class="footer-col--wide">
+          <h3 class="footer-heading">Studio desk</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:studio@creativekairos.com">studio@creativekairos.com</a></li>
+            <li>By appointment · Worldwide commissions</li>
+            <li>Archival pigment prints &amp; licensing</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Creative Kairos. All rights reserved.</span>
+        <span>Official brand mark preserved in original navy and blue.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Exhibition Lightbox Viewer -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lbTitle">
+    <div class="lightbox-bar">
+      <span id="lbCounter">Plate 01 of 07</span>
+      <div class="lightbox-controls">
+        <button type="button" id="lbPrev" class="lb-btn" aria-label="Previous plate">Previous</button>
+        <button type="button" id="lbNext" class="lb-btn" aria-label="Next plate">Next</button>
+        <button type="button" id="lbClose" class="lb-btn" aria-label="Close viewer">Close</button>
+      </div>
+    </div>
+
+    <div class="lightbox-body">
+      <div class="lightbox-stage">
+        <img id="lbImage" src="" alt="">
+      </div>
+
+      <div class="lightbox-sheet">
+        <div>
+          <span id="lbPlateId" class="meta-label">CK-01 · 2026</span>
+          <h3 id="lbTitle"></h3>
+        </div>
+        <p id="lbCaption" class="lightbox-caption"></p>
+
+        <dl class="tech-sheet">
+          <dt>Client</dt>
+          <dd id="lbClient"></dd>
+          <dt>Discipline</dt>
+          <dd id="lbDiscipline"></dd>
+          <dt>Location</dt>
+          <dd id="lbLocation"></dd>
+          <dt>Format</dt>
+          <dd id="lbFormat"></dd>
+          <dt>Lighting</dt>
+          <dd id="lbLighting"></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
