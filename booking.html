@@ -4,25 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Book a Shoot — Lumière House by Creative Kairos</title>
-  <meta name="description" content="Request a photo, video, or combined photo and video shoot with Lumière House by Creative Kairos.">
+  <meta name="description" content="Request a photo, video, or combined photo and video shoot with Lumière House, a Creative Kairos studio.">
+  <meta property="og:title" content="Book a Shoot — Lumière House">
+  <meta property="og:description" content="Request photography or video coverage with Lumière House by Creative Kairos.">
+  <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="assets/creative-kairos-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Header -->
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Header Navigation -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand-lockup" aria-label="Lumière House, a Creative Kairos studio — home">
-        <span class="logo-frame logo-frame--nav">
-          <img src="assets/creative-kairos-logo.png" alt="Creative Kairos official logo" width="42" height="42">
+        <span class="logo-mat logo-mat--nav">
+          <img src="assets/creative-kairos-logo.png" alt="Creative Kairos official logo" width="38" height="38">
         </span>
-        <span class="brand-meta">
+        <span class="brand-text">
           <span class="brand-name">Lumière House</span>
-          <span class="brand-sub">by Creative Kairos</span>
+          <span class="brand-parent">Creative Kairos</span>
         </span>
       </a>
 
@@ -32,133 +37,123 @@
         <a href="index.html#work">Work</a>
         <a href="index.html#index">Index</a>
         <a href="index.html#about">About</a>
-        <a href="booking.html" aria-current="page">Book</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#process">Process</a>
         <a href="index.html#contact">Contact</a>
+        <a href="booking.html" class="nav-cta" aria-current="page">Book a shoot</a>
       </nav>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Booking Intro (Warm Ivory) -->
-    <section class="booking-hero band-ivory" aria-labelledby="booking-title">
+  <main id="main-content">
+    <!-- Booking Intro -->
+    <section class="booking-hero surface-ivory" aria-labelledby="booking-title">
       <div class="container">
-        <div class="booking-hero-inner">
-          <p class="hero-kicker">Photo &amp; video bookings · Early 2027</p>
-          <h1 id="booking-title" class="editorial-title booking-headline">
-            Book a <em>photo or video shoot.</em>
+        <div class="booking-intro-block">
+          <p class="meta-text">Photo &amp; video requests · Lumière House</p>
+          <h1 id="booking-title" class="display-title hero-title">
+            Request a photo or video booking.
           </h1>
-          <p class="body-copy booking-intro-copy">
-            Choose whether you need stills, film, or both, pick a rough date, and share a few lines about what you’re making. We’ll reply within a couple of days with availability and a straightforward quote.
+          <p class="body-text">
+            Select coverage type, share your preferred date and location, and outline deliverables. You can open a pre-filled email draft or copy your summary directly after submitting.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Booking Form & Summary (Champagne Beige) -->
-    <section class="section band-champagne" aria-labelledby="booking-form-heading">
+    <!-- Booking Form & Summary -->
+    <section class="section surface-soft" aria-labelledby="booking-form-heading">
       <div class="container">
-        <h2 id="booking-form-heading" class="sr-only">Photo and video booking request form</h2>
-        <div class="grid-12 booking-layout">
-          <!-- Left: Live Summary & Process -->
-          <aside class="booking-aside" aria-label="Booking summary and process">
-            <div class="booking-summary">
-              <p class="summary-label">Your request</p>
+        <h2 id="booking-form-heading" class="sr-only">Booking request form</h2>
+
+        <div class="grid-12 booking-grid">
+          <aside class="booking-aside" aria-label="Booking summary">
+            <div class="summary-block">
+              <h3 class="summary-heading">Summary</h3>
               <dl class="summary-list">
                 <div>
                   <dt>Coverage</dt>
                   <dd id="sumService">Photo + Video</dd>
                 </div>
                 <div>
-                  <dt>Shoot type</dt>
-                  <dd id="sumType">Brand film &amp; campaign</dd>
+                  <dt>Type</dt>
+                  <dd id="sumType">Architecture &amp; interiors</dd>
                 </div>
                 <div>
                   <dt>Length</dt>
-                  <dd id="sumLength">Full day (up to 8 hrs)</dd>
+                  <dd id="sumLength">Full day</dd>
                 </div>
                 <div>
-                  <dt>Preferred date</dt>
-                  <dd id="sumDate">Flexible / not chosen yet</dd>
+                  <dt>Date</dt>
+                  <dd id="sumDate">Not selected</dd>
                 </div>
                 <div>
                   <dt>Location</dt>
-                  <dd id="sumLocation">To be decided</dd>
+                  <dd id="sumLocation">Not specified</dd>
                 </div>
                 <div>
                   <dt>Estimate</dt>
-                  <dd>Custom quote on reply</dd>
+                  <dd>Confirmed by reply</dd>
                 </div>
               </dl>
             </div>
 
-            <div class="booking-steps">
-              <h3 class="practice-list-title">How booking works</h3>
-              <ol class="steps-list">
-                <li><strong>Send the basics</strong> — dates, location, and whether it’s photo, video, or both.</li>
-                <li><strong>Quote &amp; availability</strong> — we confirm open dates and send a clear estimate within two days.</li>
-                <li><strong>Quick call &amp; shoot day</strong> — we lock the shot list, scout the light, and handle the rest.</li>
-              </ol>
-            </div>
-
-            <div class="booking-direct">
-              <p>Prefer email?</p>
-              <a href="mailto:studio@creativekairos.com">studio@creativekairos.com</a>
-              <span>Monday – Friday, 9:30 – 18:00</span>
+            <div class="direct-contact">
+              <p class="meta-text">Direct contact</p>
+              <a href="mailto:studio@creativekairos.com" class="text-link">studio@creativekairos.com</a>
             </div>
           </aside>
 
-          <!-- Right: Form -->
-          <div class="booking-form-col">
+          <div class="booking-main">
             <form id="bookingForm" class="booking-form" novalidate>
-              <!-- Service Radio Tabs -->
               <fieldset class="service-fieldset">
-                <legend class="fieldset-legend">What are we shooting?</legend>
-                <div class="service-options">
-                  <label class="service-option">
+                <legend class="field-legend">Coverage</legend>
+                <div class="service-tabs">
+                  <label class="service-tab">
                     <input type="radio" name="serviceType" value="Photo">
-                    <span class="service-option-body">
+                    <span class="service-tab-body">
                       <strong>Photography</strong>
-                      <span>Architecture, lookbooks, still life, portraits</span>
+                      <span>Stills only</span>
                     </span>
                   </label>
-                  <label class="service-option">
+                  <label class="service-tab">
                     <input type="radio" name="serviceType" value="Video">
-                    <span class="service-option-body">
-                      <strong>Video &amp; Film</strong>
-                      <span>Brand films, reels, walkthroughs, events</span>
+                    <span class="service-tab-body">
+                      <strong>Video</strong>
+                      <span>Motion &amp; edits</span>
                     </span>
                   </label>
-                  <label class="service-option">
+                  <label class="service-tab">
                     <input type="radio" name="serviceType" value="Photo + Video" checked>
-                    <span class="service-option-body">
+                    <span class="service-tab-body">
                       <strong>Photo + Video</strong>
-                      <span>Stills and motion captured in one shoot</span>
+                      <span>Combined shoot</span>
                     </span>
                   </label>
                 </div>
               </fieldset>
 
-              <div class="booking-fields">
+              <div class="editorial-form">
                 <div class="field">
                   <label for="shootType">Shoot type</label>
                   <select id="shootType" name="shootType">
-                    <option value="Brand film &amp; campaign">Brand film &amp; campaign</option>
                     <option value="Architecture &amp; interiors">Architecture &amp; interiors</option>
-                    <option value="Lookbook &amp; editorial">Lookbook &amp; editorial</option>
-                    <option value="Reels &amp; social video">Reels &amp; social video</option>
-                    <option value="Event or wedding">Event or wedding</option>
+                    <option value="Editorial &amp; lookbook">Editorial &amp; lookbook</option>
+                    <option value="Still life &amp; product">Still life &amp; product</option>
                     <option value="Portraits">Portraits</option>
-                    <option value="Product &amp; still life">Product &amp; still life</option>
+                    <option value="Brand film &amp; promo">Brand film &amp; promo</option>
+                    <option value="Short social edits">Short social edits</option>
+                    <option value="Event documentation">Event documentation</option>
                   </select>
                 </div>
 
                 <div class="field">
                   <label for="sessionLength">Session length</label>
                   <select id="sessionLength" name="sessionLength">
-                    <option value="Half day (up to 4 hrs)">Half day (up to 4 hrs)</option>
-                    <option value="Full day (up to 8 hrs)" selected>Full day (up to 8 hrs)</option>
-                    <option value="Multi-day shoot">Multi-day shoot</option>
-                    <option value="Not sure yet">Not sure yet</option>
+                    <option value="Half day">Half day</option>
+                    <option value="Full day" selected>Full day</option>
+                    <option value="Multi-day">Multi-day</option>
+                    <option value="Undecided">Undecided</option>
                   </select>
                 </div>
 
@@ -182,7 +177,7 @@
                 <div class="field">
                   <label for="budgetRange">Budget range (optional)</label>
                   <select id="budgetRange" name="budgetRange">
-                    <option value="Prefer to discuss">Prefer to discuss</option>
+                    <option value="To be discussed">To be discussed</option>
                     <option value="Under $1,000">Under $1,000</option>
                     <option value="$1,000 – $2,500">$1,000 – $2,500</option>
                     <option value="$2,500 – $5,000">$2,500 – $5,000</option>
@@ -191,38 +186,38 @@
                 </div>
 
                 <div class="field">
-                  <label for="clientName">Your name or studio</label>
-                  <input id="clientName" name="clientName" type="text" autocomplete="name" placeholder="Your name" aria-describedby="nameError" required>
+                  <label for="clientName">Name or studio</label>
+                  <input id="clientName" name="clientName" type="text" autocomplete="name" aria-describedby="nameError" required>
                   <span id="nameError" class="field-error" aria-live="polite"></span>
                 </div>
 
                 <div class="field">
                   <label for="clientEmail">Email</label>
-                  <input id="clientEmail" name="clientEmail" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="emailError" required>
+                  <input id="clientEmail" name="clientEmail" type="email" autocomplete="email" aria-describedby="emailError" required>
                   <span id="emailError" class="field-error" aria-live="polite"></span>
                 </div>
 
                 <div class="field field--full">
-                  <label for="clientPhone">Phone or WhatsApp (optional)</label>
-                  <input id="clientPhone" name="clientPhone" type="tel" autocomplete="tel" placeholder="+1 555 0100">
+                  <label for="clientPhone">Phone (optional)</label>
+                  <input id="clientPhone" name="clientPhone" type="tel" autocomplete="tel">
                 </div>
 
                 <div class="field field--full">
-                  <label for="projectBrief">What do you need delivered?</label>
-                  <textarea id="projectBrief" name="projectBrief" placeholder="Share roughly how many photos, film length or vertical reels, references, and any deadline..." aria-describedby="briefError" required></textarea>
+                  <label for="projectBrief">Deliverables &amp; notes</label>
+                  <textarea id="projectBrief" name="projectBrief" placeholder="Approximate image count, film length, aspect ratios, usage, and deadline..." aria-describedby="briefError" required></textarea>
                   <span id="briefError" class="field-error" aria-live="polite"></span>
                 </div>
 
                 <div class="form-footer">
-                  <p class="form-note">No payment is taken here — we confirm availability first.</p>
-                  <button type="submit" class="btn-primary">Request booking</button>
+                  <p class="meta-text">No payment is collected on this page.</p>
+                  <button type="submit" class="btn-primary">Prepare booking request</button>
                 </div>
 
-                <div id="bookingStatus" class="booking-status" role="status" aria-live="polite">
-                  <p id="bookingStatusText" class="booking-status-text"></p>
-                  <div class="booking-status-actions">
-                    <a id="mailtoDraftLink" class="btn-primary" href="mailto:studio@creativekairos.com">Open in email app</a>
-                    <button type="button" id="copySummaryBtn" class="btn-link btn-link--button">Copy summary</button>
+                <div id="bookingStatus" class="status-panel" role="status" aria-live="polite">
+                  <p id="bookingStatusText"></p>
+                  <div class="status-actions">
+                    <a id="mailtoDraftLink" class="btn-primary" href="mailto:studio@creativekairos.com">Open email app</a>
+                    <button type="button" id="copySummaryBtn" class="text-link text-link--button">Copy summary</button>
                   </div>
                 </div>
               </div>
@@ -236,53 +231,41 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
-      <div class="grid-12">
-        <div class="footer-brand-col">
-          <span class="logo-frame logo-frame--footer">
-            <img src="assets/creative-kairos-logo.png" alt="Creative Kairos official logo" width="64" height="64">
+      <div class="grid-12 footer-grid">
+        <div class="footer-brand">
+          <span class="logo-mat logo-mat--footer">
+            <img src="assets/creative-kairos-logo.png" alt="Creative Kairos official logo" width="52" height="52">
           </span>
-          <div class="footer-company-info">
-            <h2>Lumière House</h2>
-            <p>
-              Independent photo &amp; video studio for architecture, lookbooks, still life, and portraits. Part of Creative Kairos.
-            </p>
+          <div>
+            <p class="footer-name">Lumière House</p>
+            <p class="footer-sub">Photography &amp; video studio by Creative Kairos.</p>
           </div>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-heading">Site</h3>
+          <h3 class="footer-label">Navigation</h3>
           <ul class="footer-links">
             <li><a href="index.html#work">Work</a></li>
             <li><a href="index.html#index">Index</a></li>
             <li><a href="index.html#about">About</a></li>
-            <li><a href="booking.html">Book a shoot</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#process">Process</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h3 class="footer-heading">Bookings</h3>
+          <h3 class="footer-label">Contact</h3>
           <ul class="footer-links">
-            <li>Photography</li>
-            <li>Video &amp; film</li>
-            <li>Photo + video</li>
-            <li>Reels &amp; edits</li>
-          </ul>
-        </div>
-
-        <div class="footer-col--wide">
-          <h3 class="footer-heading">Studio</h3>
-          <ul class="footer-links">
+            <li><a href="booking.html">Book a shoot</a></li>
+            <li><a href="index.html#contact">Send a message</a></li>
             <li><a href="mailto:studio@creativekairos.com">studio@creativekairos.com</a></li>
-            <li>Worldwide commissions</li>
-            <li>Print editions by request</li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
         <span>© 2026 Lumière House · Creative Kairos</span>
-        <span>Available for assignments worldwide.</span>
+        <span>Temporary static email handoff until backend integration is connected.</span>
       </div>
     </div>
   </footer>
